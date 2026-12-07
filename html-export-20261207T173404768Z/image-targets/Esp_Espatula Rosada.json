@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 128,
+    "width": 768,
+    "height": 1024,
+    "isRotated": false,
+    "originalWidth": 1024,
+    "originalHeight": 1024
+  },
+  "imagePath": "image-targets/Esp_Espatula Rosada_luminance.png",
+  "metadata": null,
+  "name": "Esp_Espatula Rosada",
+  "resources": {
+    "originalImage": "Esp_Espatula Rosada_original.png",
+    "croppedImage": "Esp_Espatula Rosada_cropped.png",
+    "thumbnailImage": "Esp_Espatula Rosada_thumbnail.png",
+    "luminanceImage": "Esp_Espatula Rosada_luminance.png"
+  },
+  "created": 1796664673916,
+  "updated": 1796664673916
+}
